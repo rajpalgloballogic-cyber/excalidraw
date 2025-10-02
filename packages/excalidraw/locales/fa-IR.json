@@ -11,8 +11,8 @@
     "copyAsPng": "کپی در حافطه موقت به صورت PNG",
     "copyAsSvg": "کپی در حافطه موقت به صورت SVG",
     "copyText": "کپی در حافطه موقت به صورت متن",
-    "copySource": "",
-    "convertToCode": "",
+    "copySource": "کپی منبع در حافظه موقت",
+    "convertToCode": "تبدیل به کد",
     "bringForward": "جلو آوردن",
     "sendToBack": "پس فرستادن",
     "bringToFront": "جلو آوردن",
@@ -38,12 +38,12 @@
     "arrowhead_none": "هیچ کدام",
     "arrowhead_arrow": "پیکان",
     "arrowhead_bar": "میله ای",
-    "arrowhead_circle": "",
-    "arrowhead_circle_outline": "",
+    "arrowhead_circle": "دایره",
+    "arrowhead_circle_outline": "دایره (خطی)",
     "arrowhead_triangle": "مثلث",
-    "arrowhead_triangle_outline": "",
-    "arrowhead_diamond": "",
-    "arrowhead_diamond_outline": "",
+    "arrowhead_triangle_outline": "مثلث (خطی)",
+    "arrowhead_diamond": "لوزی",
+    "arrowhead_diamond_outline": "لوزی (خطی)",
     "fontSize": "اندازه قلم",
     "fontFamily": "نوع قلم",
     "addWatermark": "\"ساخته شده با Excalidraw\" را اضافه کن",
@@ -115,12 +115,12 @@
     "createContainerFromText": "متن را در یک جایگاه بپیچید",
     "link": {
       "edit": "ویرایش لینک",
-      "editEmbed": "",
+      "editEmbed": "ویرایش جاسازی شده",
       "create": "ایجاد پیوند",
-      "createEmbed": "",
+      "createEmbed": "ایجاد جاسازی شده",
       "label": "لینک",
-      "labelEmbed": "",
-      "empty": ""
+      "labelEmbed": "برچسب جاسازی شده",
+      "empty": "خالی"
     },
     "lineEditor": {
       "edit": "ویرایش لینک",
@@ -134,11 +134,11 @@
     },
     "statusPublished": "منتشر شده",
     "sidebarLock": "باز نگه داشتن سایدبار",
-    "selectAllElementsInFrame": "",
-    "removeAllElementsFromFrame": "",
+    "selectAllElementsInFrame": "انتخاب همه عناصر در قاب",
+    "removeAllElementsFromFrame": "حذف همه عناصر از قاب",
     "eyeDropper": "انتخاب رنگ از کرباس",
-    "textToDiagram": "",
-    "prompt": ""
+    "textToDiagram": "متن به نمودار",
+    "prompt": "پیشنهاد"
   },
   "library": {
     "noItems": "آیتمی به اینجا اضافه نشده...",
@@ -172,16 +172,16 @@
     "darkMode": "حالت تیره",
     "lightMode": "حالت روشن",
     "zenMode": "حالت ذن",
-    "objectsSnapMode": "",
+    "objectsSnapMode": "حالت چسبندگی اشیاء",
     "exitZenMode": "خروج از حالت تمرکز",
     "cancel": "لغو",
     "clear": "پاک کردن",
     "remove": "پاک کردن",
-    "embed": "",
+    "embed": "جاسازی",
     "publishLibrary": "انتشار",
     "submit": "ارسال",
     "confirm": "تایید",
-    "embeddableInteractionButton": ""
+    "embeddableInteractionButton": "دکمه تعامل جاسازی شده"
   },
   "alerts": {
     "clearReset": "این کار کل صفحه را پاک میکند. آیا مطمئنید؟",
@@ -211,13 +211,13 @@
     "imageInsertError": "عکس ارسال نشد. بعداً دوباره تلاش کنید...",
     "fileTooBig": "فایل خیلی بزرگ است حداکثر اندازه مجاز {{maxSize}}.",
     "svgImageInsertError": "تصویر SVG وارد نشد. نشانه گذاری SVG نامعتبر به نظر می رسد.",
-    "failedToFetchImage": "",
+    "failedToFetchImage": "دریافت تصویر ناموفق بود",
     "invalidSVGString": "SVG نادرست.",
     "cannotResolveCollabServer": "به سرور collab متصل نشد. لطفا صفحه را مجددا بارگذاری کنید و دوباره تلاش کنید.",
     "importLibraryError": "داده‌ها بارگذاری نشدند",
     "collabSaveFailed": "در پایگاه داده باطن ذخیره نشد. اگر مشکلات همچنان ادامه داشت، باید فایل خود را به صورت محلی ذخیره کنید تا مطمئن شوید کار خود را از دست نمی دهید.",
     "collabSaveFailed_sizeExceeded": "در پایگاه داده بکند ذخیره نشد. اگر مشکلات همچنان ادامه داشت، باید فایل خود را به صورت محلی ذخیره کنید تا مطمئن شوید کار خود را از دست نمی دهید.",
-    "imageToolNotSupported": "",
+    "imageToolNotSupported": "ابزار تصویر پشتیبانی نمی‌شود",
     "brave_measure_text_error": {
       "line1": "به نظر می‌رسد از مرورگر Brave با تنظیم <bold> مسدود کردن شدید اثرانگشت</bold> استفاده می‌کنید.",
       "line2": "این می تواند منجر به شکستن <bold>عناصر متن</bold> در نقاشی های شما شود.",
@@ -225,13 +225,13 @@
       "line4": "اگر غیرفعال کردن این تنظیم نمایش عناصر متنی را برطرف نکرد، لطفاً یک <issueLink>مشکل</issueLink> را در GitHub ما باز کنید یا برای ما در <discordLink>Discord</discordLink> بنویسید."
     },
     "libraryElementTypeError": {
-      "embeddable": "",
-      "iframe": "",
-      "image": ""
+      "embeddable": "جاسازی شده",
+      "iframe": "فریم درون‌خطی",
+      "image": "تصویر"
     },
-    "asyncPasteFailedOnRead": "",
-    "asyncPasteFailedOnParse": "",
-    "copyToSystemClipboardFailed": ""
+    "asyncPasteFailedOnRead": "جایگذاری ناهمزمان در خواندن ناموفق بود",
+    "asyncPasteFailedOnParse": "جایگذاری ناهمزمان در تجزیه ناموفق بود",
+    "copyToSystemClipboardFailed": "کپی در کلیپ‌بورد سیستم ناموفق بود"
   },
   "toolBar": {
     "selection": "گزینش",
@@ -248,14 +248,14 @@
     "penMode": "حالت قلم - جلوگیری از تماس",
     "link": "افزودن/به‌روزرسانی پیوند برای شکل انتخابی",
     "eraser": "پاک کن",
-    "frame": "",
-    "magicframe": "",
-    "embeddable": "",
-    "laser": "",
+    "frame": "قاب",
+    "magicframe": "قاب جادویی",
+    "embeddable": "جاسازی شده",
+    "laser": "لیزر",
     "hand": "دست (ابزار پانینگ)",
     "extraTools": "ابزارهای بیشتر",
-    "mermaidToExcalidraw": "",
-    "magicSettings": ""
+    "mermaidToExcalidraw": "Mermaid به Excalidraw",
+    "magicSettings": "تنظیمات جادویی"
   },
   "headings": {
     "canvasActions": "عملیات روی بوم",
@@ -267,7 +267,7 @@
     "linearElement": "برای چند نقطه کلیک و برای یک خط بکشید",
     "freeDraw": "کلیک کنید و بکشید و وقتی کار تمام شد رها کنید",
     "text": "نکته: با برنامه انتخاب شده شما میتوانید با دوبار کلیک کردن هرکجا میخواید متن اظاف کنید",
-    "embeddable": "",
+    "embeddable": "برای جاسازی محتوا کلیک کنید",
     "text_selected": "دوبار کلیک کنید یا Enter را فشار دهید تا نقاط را ویرایش کنید",
     "text_editing": "Escape یا CtrlOrCmd+ENTER را فشار دهید تا ویرایش تمام شود",
     "linearElementMulti": "روی آخرین نقطه کلیک کنید یا کلید ESC را بزنید یا کلید Enter را بزنید برای اتمام کار",
@@ -284,7 +284,7 @@
     "deepBoxSelect": "CtrlOrCmd را برای انتخاب عمیق و جلوگیری از کشیدن نگه دارید",
     "eraserRevert": "Alt را نگه دارید تا عناصر علامت گذاری شده برای حذف برگردند",
     "firefox_clipboard_write": "احتمالاً می‌توان این ویژگی را با تنظیم پرچم «dom.events.asyncClipboard.clipboardItem» روی «true» فعال کرد. برای تغییر پرچم های مرورگر در فایرفاکس، از صفحه \"about:config\" دیدن کنید.",
-    "disableSnapping": ""
+    "disableSnapping": "غیرفعال کردن چسبندگی"
   },
   "canvasError": {
     "cannotShowPreview": "پیش نمایش نشان داده نمی شود",
@@ -292,11 +292,11 @@
     "canvasTooBigTip": "نکته: سعی کنید دورترین عناصر را کمی به همدیگر نزدیک کنید."
   },
   "errorSplash": {
-    "headingMain": "",
+    "headingMain": "خطا در Excalidraw",
     "clearCanvasMessage": "اگر بازنشانی صفحه مشکل را حل نکرد این را امتحان کنید ",
     "clearCanvasCaveat": " این باعث میشود کارهای شما ذخیره نشود ",
-    "trackedToSentry": "",
-    "openIssueMessage": "",
+    "trackedToSentry": "این خطا برای بهبود نرم‌افزار ردیابی می‌شود",
+    "openIssueMessage": "اگر این مشکل همچنان ادامه دارد، لطفاً یک مشکل در GitHub باز کنید",
     "sceneContent": "محتوای صحنه:"
   },
   "roomDialog": {
@@ -376,9 +376,9 @@
       "required": "لازم",
       "website": "وارد کردن آدرس درست"
     },
-    "noteDescription": "",
-    "noteGuidelines": "",
-    "noteLicense": "",
+    "noteDescription": "کتابخانه خود را برای قرارگیری در <link>مخزن کتابخانه عمومی</link> ارسال کنید تا دیگران بتوانند در نقاشی‌های خود از آن استفاده کنند.",
+    "noteGuidelines": "کتابخانه ابتدا باید به صورت دستی تأیید شود. لطفاً <link>راهنماها</link> را قبل از ارسال بخوانید. برای ارتباط و ایجاد تغییرات در صورت درخواست، به حساب GitHub نیاز دارید، اما به شدت ضروری نیست.",
+    "noteLicense": "با ارسال، شما موافقت می‌کنید که کتابخانه تحت <link>مجوز MIT</link> منتشر شود، که به طور خلاصه به معنای آن است که هر کسی می‌تواند بدون محدودیت از آن‌ها استفاده کند.",
     "noteItems": "هر مورد کتابخانه باید نام خاص خود را داشته باشد تا قابل فیلتر باشد. اقلام کتابخانه زیر شامل خواهد شد:",
     "atleastOneLibItem": "لطفاً حداقل یک مورد از کتابخانه را برای شروع انتخاب کنید",
     "republishWarning": "توجه: برخی از موارد انتخاب شده به عنوان قبلاً منتشر شده/ارسال شده علامت گذاری شده اند. شما فقط باید هنگام به‌روزرسانی یک کتابخانه موجود یا ارسال، موارد را دوباره ارسال کنید."
@@ -392,22 +392,22 @@
     "removeItemsFromLib": "موارد انتخاب شده از موارد پسندیده حذف شوند"
   },
   "imageExportDialog": {
-    "header": "",
+    "header": "تنظیمات خروجی تصویر",
     "label": {
       "withBackground": "پس زمینه",
-      "onlySelected": "",
+      "onlySelected": "فقط انتخاب شده",
       "darkMode": "حالت تیره",
-      "embedScene": "",
-      "scale": "",
-      "padding": ""
+      "embedScene": "جاسازی صحنه",
+      "scale": "مقیاس",
+      "padding": "فاصله داخلی"
     },
     "tooltip": {
-      "embedScene": ""
+      "embedScene": "صحنه را در تصویر جاسازی کنید"
     },
     "title": {
-      "exportToPng": "",
-      "exportToSvg": "",
-      "copyPngToClipboard": ""
+      "exportToPng": "خروجی به PNG",
+      "exportToSvg": "خروجی به SVG",
+      "copyPngToClipboard": "کپی PNG در کلیپ‌بورد"
     },
     "button": {
       "exportToPng": "PNG",
@@ -444,8 +444,8 @@
     "canvas": "بوم",
     "selection": "انتخاب",
     "pasteAsSingleElement": "از {{shortcut}} برای چسباندن به عنوان یک عنصر استفاده کنید،\nیا در یک ویرایشگر متن موجود جایگذاری کنید",
-    "unableToEmbed": "",
-    "unrecognizedLinkFormat": ""
+    "unableToEmbed": "قادر به جاسازی نیست",
+    "unrecognizedLinkFormat": "فرمت لینک شناخته نشده"
   },
   "colors": {
     "transparent": "شفاف",
@@ -478,48 +478,48 @@
     }
   },
   "colorPicker": {
-    "mostUsedCustomColors": "",
+    "mostUsedCustomColors": "رنگ‌های سفارشی پرکاربرد",
     "colors": "رنگ‌ها",
     "shades": "جلوه‌ها",
     "hexCode": "کدِ هگز",
-    "noShades": ""
+    "noShades": "جلوه‌ای موجود نیست"
   },
   "overwriteConfirm": {
     "action": {
       "exportToImage": {
-        "title": "",
-        "button": "",
-        "description": ""
+        "title": "خروجی به تصویر",
+        "button": "خروجی به تصویر",
+        "description": "تصویر را به فایل صادر کنید"
       },
       "saveToDisk": {
         "title": "ذخیره در دیسک",
         "button": "ذخیره در دیسک",
-        "description": ""
+        "description": "فایل را در دیسک ذخیره کنید"
       },
       "excalidrawPlus": {
-        "title": "",
-        "button": "",
-        "description": ""
+        "title": "Excalidraw+",
+        "button": "Excalidraw+",
+        "description": "به Excalidraw+ بروید"
       }
     },
     "modal": {
       "loadFromFile": {
         "title": "بارگذاری از فایل",
         "button": "بارگذاری از فایل",
-        "description": ""
+        "description": "فایل را از دیسک بارگذاری کنید"
       },
       "shareableLink": {
-        "title": "",
-        "button": "",
-        "description": ""
+        "title": "لینک قابل اشتراک",
+        "button": "لینک قابل اشتراک",
+        "description": "لینک قابل اشتراک ایجاد کنید"
       }
     }
   },
   "mermaid": {
-    "title": "",
-    "button": "",
-    "description": "",
-    "syntax": "",
+    "title": "Mermaid به Excalidraw",
+    "button": "تبدیل Mermaid",
+    "description": "کد Mermaid را به نمودار Excalidraw تبدیل کنید",
+    "syntax": "نحو",
     "preview": "پیش‌نمایش"
   }
 }
